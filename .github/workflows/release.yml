@@ -8,20 +8,21 @@ on:
         type: string
         required: false
       dry-run:
-        description: Check release prerequisites, such as RubyGems Trusted Publishing, without releasing.
+        description: Prepare, test, and build the release without publishing it.
         type: boolean
         default: false
 
 permissions:
+  actions: read
   contents: write
   id-token: write
 
 jobs:
   release:
     if: github.repository == 'dblock/fui' && github.ref == 'refs/heads/master'
-    uses: dblock/ruby-gem-release/.github/workflows/release.yml@v0.9.0
+    uses: dblock/ruby-gem-release/.github/workflows/release.yml@b5352ba558b8d509cc5ab3146a6ecd68da4b9a31 # v0.12.0
     with:
       ruby-version: '3.3'
       version: ${{ inputs.version }}
       dry-run: ${{ inputs.dry-run }}
-      test: bundle exec rake lint spec
+      test-command: bundle exec rake lint spec

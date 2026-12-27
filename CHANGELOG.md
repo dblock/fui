@@ -1,5 +1,8 @@
 ### 0.7.1 (Next)
 
+* [#64](https://github.com/dblock/fui/pull/64): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#64](https://github.com/dblock/fui/pull/64): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#64](https://github.com/dblock/fui/pull/64): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.7.0 (2026/11/25)
