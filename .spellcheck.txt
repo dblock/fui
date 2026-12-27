@@ -6,6 +6,7 @@ codebase
 cpp
 customClass
 dblock
+Dependabot
 Doubrovkine
 dstnbrkr
 Ezor
@@ -34,6 +35,7 @@ RSpec
 rubocop
 RubyGems
 shachlan
+SHAs
 stty
 subclasses
 sublicense

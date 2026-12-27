@@ -13,8 +13,7 @@ permissions:
 jobs:
   comment:
     name: Post Review Comment
-    # danger/danger-pr-comment v0.3.0
-    uses: danger/danger-pr-comment/.github/workflows/danger-comment.yml@645e89bcc7be89ee7e8362166110b05cbced8e59
+    uses: danger/danger-pr-comment/.github/workflows/danger-comment.yml@3acde405816f7fbcf5f0c76ca7bfe943ef05397d # v0.4.0
     with:
       base-branch: '*'
       comment-empty: false
